@@ -1,0 +1,41 @@
+﻿app/dashboard/akademik/halaqah/page.tsx(397,61): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+app/dashboard/akademik/halaqah/page.tsx(406,61): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+app/dashboard/akademik/halaqah/page.tsx(413,61): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+app/dashboard/akademik/halaqah/page.tsx(428,61): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+app/dashboard/asrama/page.tsx(87,9): error TS2322: Type '{ children: Element; title: string; description: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; }' is not assignable to type 'IntrinsicAttributes & PageHeaderProps'.
+  Property 'icon' does not exist on type 'IntrinsicAttributes & PageHeaderProps'.
+app/dashboard/kedisiplinan/page.tsx(72,22): error TS2322: Type 'string' is not assignable to type 'number'.
+app/dashboard/kedisiplinan/page.tsx(74,20): error TS2345: Argument of type '{ id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; }' is not assignable to parameter of type 'RiwayatPoin'.
+  Type '{ id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; }' is missing the following properties from type 'RiwayatPoin': santriNama, santriKelas, guru
+app/dashboard/kedisiplinan/page.tsx(76,23): error TS2322: Type 'string' is not assignable to type 'number'.
+app/dashboard/kedisiplinan/page.tsx(78,21): error TS2345: Argument of type '{ id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; }' is not assignable to parameter of type 'Perizinan'.
+  Type '{ id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; }' is missing the following properties from type 'Perizinan': santriNama, santriKelas, guru
+app/dashboard/kedisiplinan/page.tsx(404,37): error TS2345: Argument of type '(p: JenisPoin[]) => (JenisPoin | { id: string; nama: string; jenis: "Penghargaan"; bobot: number; keterangan: string; aktif: true; })[]' is not assignable to parameter of type 'SetStateAction<JenisPoin[]>'.
+  Type '(p: JenisPoin[]) => (JenisPoin | { id: string; nama: string; jenis: "Penghargaan"; bobot: number; keterangan: string; aktif: true; })[]' is not assignable to type '(prevState: JenisPoin[]) => JenisPoin[]'.
+    Type '(JenisPoin | { id: string; nama: string; jenis: "Penghargaan"; bobot: number; keterangan: string; aktif: true; })[]' is not assignable to type 'JenisPoin[]'.
+      Type 'JenisPoin | { id: string; nama: string; jenis: "Penghargaan"; bobot: number; keterangan: string; aktif: true; }' is not assignable to type 'JenisPoin'.
+        Type '{ id: string; nama: string; jenis: "Penghargaan"; bobot: number; keterangan: string; aktif: true; }' is not assignable to type 'JenisPoin'.
+          Types of property 'id' are incompatible.
+            Type 'string' is not assignable to type 'number'.
+app/dashboard/kedisiplinan/page.tsx(406,40): error TS2345: Argument of type '(p: KategoriPerizinan[]) => (KategoriPerizinan | { id: string; nama: string; kodeWarna: string; aktif: true; })[]' is not assignable to parameter of type 'SetStateAction<KategoriPerizinan[]>'.
+  Type '(p: KategoriPerizinan[]) => (KategoriPerizinan | { id: string; nama: string; kodeWarna: string; aktif: true; })[]' is not assignable to type '(prevState: KategoriPerizinan[]) => KategoriPerizinan[]'.
+    Type '(KategoriPerizinan | { id: string; nama: string; kodeWarna: string; aktif: true; })[]' is not assignable to type 'KategoriPerizinan[]'.
+      Type 'KategoriPerizinan | { id: string; nama: string; kodeWarna: string; aktif: true; }' is not assignable to type 'KategoriPerizinan'.
+        Type '{ id: string; nama: string; kodeWarna: string; aktif: true; }' is not assignable to type 'KategoriPerizinan'.
+          Types of property 'id' are incompatible.
+            Type 'string' is not assignable to type 'number'.
+app/dashboard/kedisiplinan/page.tsx(472,39): error TS2345: Argument of type '(p: RiwayatPoin[]) => (RiwayatPoin | { id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; })[]' is not assignable to parameter of type 'SetStateAction<RiwayatPoin[]>'.
+  Type '(p: RiwayatPoin[]) => (RiwayatPoin | { id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; })[]' is not assignable to type '(prevState: RiwayatPoin[]) => RiwayatPoin[]'.
+    Type '(RiwayatPoin | { id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; })[]' is not assignable to type 'RiwayatPoin[]'.
+      Type 'RiwayatPoin | { id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; }' is not assignable to type 'RiwayatPoin'.
+        Type '{ id: number; santriId: string; tindakan: string; poin: number; jenis: "Penghargaan"; tanggal: string; guruId: string; isCritical: false; keterangan: string; }' is missing the following properties from type 'RiwayatPoin': santriNama, santriKelas, guru
+app/dashboard/kedisiplinan/page.tsx(474,39): error TS2345: Argument of type '(p: Perizinan[]) => (Perizinan | { id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; })[]' is not assignable to parameter of type 'SetStateAction<Perizinan[]>'.
+  Type '(p: Perizinan[]) => (Perizinan | { id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; })[]' is not assignable to type '(prevState: Perizinan[]) => Perizinan[]'.
+    Type '(Perizinan | { id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; })[]' is not assignable to type 'Perizinan[]'.
+      Type 'Perizinan | { id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; }' is not assignable to type 'Perizinan'.
+        Type '{ id: number; santriId: string; kategori: string; kodeWarna: string; mulai: string; selesai: string; catatan: string; status: "Aktif"; guruId: string; }' is missing the following properties from type 'Perizinan': santriNama, santriKelas, guru
+app/dashboard/page.tsx(1000,23): error TS2304: Cannot find name 'stafData'.
+app/dashboard/page.tsx(1000,36): error TS7006: Parameter 's' implicitly has an 'any' type.
+app/dashboard/page.tsx(1002,25): error TS2304: Cannot find name 'stafData'.
+app/dashboard/page.tsx(1003,16): error TS7006: Parameter 's' implicitly has an 'any' type.
+app/dashboard/page.tsx(1004,13): error TS7006: Parameter 'staf' implicitly has an 'any' type.
